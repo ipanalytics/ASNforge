@@ -9,7 +9,9 @@ sources:
   rir:
     enabled: true
     urls:
-      afrinic: "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest"
+      # ftp.afrinic.net drops TLS/EARLY-EOF from GitHub runners; the RIPE NCC mirror
+      # serves the same delegated-afrinic-extended-latest byte for byte.
+      afrinic: \"https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-extended-latest"
       apnic: "https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest"
       arin: "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest"
       lacnic: "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest"
