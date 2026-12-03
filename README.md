@@ -25,44 +25,44 @@ ASNForge builds reproducible ASN and prefix-origin intelligence artifacts for IP
 
 | Field | Value |
 | --- | ---: |
-| Build ID | `20261130-134447Z` |
+| Build ID | `20261203-022156Z` |
 | Profile | `public-safe` |
-| Generated | `2026-11-30T13:44:47Z` |
+| Generated | `2026-12-03T02:21:56Z` |
 | Quality | `PASS` |
-| ASN profiles | 140,507 |
-| Named ASN profiles | 123,304 |
-| Prefixes | 1,496,816 |
-| MMDB inserted prefixes | 1,496,816 |
-| MOAS prefixes | 13,697 |
-| Private ASN records | 170 |
+| ASN profiles | 140,513 |
+| Named ASN profiles | 123,342 |
+| Prefixes | 1,505,004 |
+| MMDB inserted prefixes | 1,505,004 |
+| MOAS prefixes | 13,908 |
+| Private ASN records | 176 |
 | Reserved ASN records | 28 |
-| Unknown type ASNs | 126,283 |
-| Build duration seconds | 64.41 |
+| Unknown type ASNs | 126,286 |
+| Build duration seconds | 66.50 |
 
 ## Sources
 
 | Name | URL | Size | SHA256 |
 | --- | --- | ---: | --- |
-| `afrinic` | [delegated-afrinic-extended-latest](https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-extended-latest) | 1,010,449 | `431c41a9be6a` |
-| `apnic` | [delegated-apnic-extended-latest](https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest) | 9,322,653 | `32b1af0b0656` |
-| `arin` | [delegated-arin-extended-latest](https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest) | 12,940,903 | `55fdaf46fe47` |
-| `lacnic` | [delegated-lacnic-extended-latest](https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest) | 4,592,431 | `83224c02dfed` |
-| `ripe` | [delegated-ripencc-extended-latest](https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest) | 18,147,184 | `c2cd097da3bc` |
-| `ed2d58969c8c-table.jsonl` | [table.jsonl](https://bgp.tools/table.jsonl) | 77,229,423 | `16912cba66b6` |
-| `asn_catalog` | [asns.csv](https://bgp.tools/asns.csv) | 5,620,588 | `44669c7779da` |
+| `afrinic` | [delegated-afrinic-extended-latest](https://ftp.ripe.net/pub/stats/afrinic/delegated-afrinic-extended-latest) | 1,011,402 | `4359c9c64cbb` |
+| `apnic` | [delegated-apnic-extended-latest](https://ftp.apnic.net/stats/apnic/delegated-apnic-extended-latest) | 9,325,212 | `cff313f85899` |
+| `arin` | [delegated-arin-extended-latest](https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest) | 12,947,298 | `478c7ac3c8e0` |
+| `lacnic` | [delegated-lacnic-extended-latest](https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest) | 4,593,745 | `7ddd60708b18` |
+| `ripe` | [delegated-ripencc-extended-latest](https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest) | 18,150,065 | `b6ae107be992` |
+| `ed2d58969c8c-table.jsonl` | [table.jsonl](https://bgp.tools/table.jsonl) | 77,652,996 | `6edfc856a099` |
+| `asn_catalog` | [asns.csv](https://bgp.tools/asns.csv) | 5,622,196 | `a7e02d49e69f` |
 | `asn_signals` | [asn-signals.csv](https://raw.githubusercontent.com/ipanalytics/IP-Knowledge-Layer/main/data/current/asn-signals.csv) | 119 | `f27bb5dba8a1` |
-| `asn_signals` | [asn-signals.csv](https://raw.githubusercontent.com/ipanalytics/ASN-Signal-Graph/main/data/current/asn-signals.csv) | 610,567 | `bda0463752f4` |
+| `asn_signals` | [asn-signals.csv](https://raw.githubusercontent.com/ipanalytics/ASN-Signal-Graph/main/data/current/asn-signals.csv) | 611,407 | `c03b1f7ff0dc` |
 
 ## Artifacts
 
 | Artifact | Size | Records |
 | --- | ---: | ---: |
-| `asnforge-asn.csv.gz` | 2,886,970 | 140,507 |
-| `asnforge-asn.jsonl.gz` | 3,656,669 | 140,507 |
+| `asnforge-asn.csv.gz` | 2,887,977 | 140,513 |
+| `asnforge-asn.jsonl.gz` | 3,657,820 | 140,513 |
 | `asnforge-diff.json` | 224 | - |
-| `asnforge-prefixes.csv.gz` | 8,943,627 | 1,496,816 |
-| `asnforge-prefixes.jsonl.gz` | 10,981,487 | 1,496,816 |
-| `asnforge.mmdb.gz` | 6,263,569 | 1,496,816 |
+| `asnforge-prefixes.csv.gz` | 9,193,406 | 1,505,004 |
+| `asnforge-prefixes.jsonl.gz` | 11,178,738 | 1,505,004 |
+| `asnforge.mmdb.gz` | 6,264,232 | 1,505,004 |
 | `manifest.json` | 3,719 | - |
 | `quality-report.md` | 2,665 | - |
 
@@ -84,6 +84,7 @@ ASNForge builds reproducible ASN and prefix-origin intelligence artifacts for IP
 
 No warnings or errors.
 <!-- ASNFORGE:RELEASE-STATS END -->
+
 
 
 
