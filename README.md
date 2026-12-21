@@ -11,7 +11,7 @@ ASNForge builds reproducible ASN and prefix-origin intelligence artifacts for IP
 <p align="center">
   <a href="https://github.com/ipanalytics/ASNforge/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ipanalytics/ASNforge/ci.yml?branch=main&label=ci"></a>
   <a href="https://github.com/ipanalytics/ASNforge/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ipanalytics/ASNforge?include_prereleases&label=release"></a>
-  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-blue"></a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <img alt="Go" src="https://img.shields.io/badge/go-1.22%2B-00ADD8">
   <img alt="Dataset" src="https://img.shields.io/badge/dataset-public--safe-success">
   <a href="https://ipanalytics.github.io/ASNforge/"><img alt="GitHub Pages" src="https://img.shields.io/badge/pages-docs-brightgreen"></a>
@@ -635,7 +635,8 @@ For internal deployments, run the same commands in CI and publish `release/curre
 
 ## License
 
-ASNForge is licensed under the [Apache License 2.0](LICENSE).
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
+
 
 ## Disclaimer
 
